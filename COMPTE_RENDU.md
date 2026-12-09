@@ -250,7 +250,7 @@ Path                  mae_mad    model_type     r2      rmse_mad    run_id
 metrics\metrics.json  91952.45   random_forest  0.9796  110916.4    30307dbf836f47cebe09a2e402e4f48d
 ```
 
-Commit : `e900116 Pipeline DVC : entraînement reproductible`.
+Commit : `6c77124 Pipeline DVC : entraînement reproductible`.
 
 > Remarque : `dvc repro` exécute la commande `python src/train.py` déclarée dans `dvc.yaml`.
 > Il faut donc que le venv soit **activé**. Sinon c'est le Python global qui est utilisé
@@ -284,7 +284,7 @@ git rev-parse --short HEAD
 
 | Run ID (MLflow) | Empreinte du dataset (DVC) | Commit Git |
 |---|---|---|
-| `30307dbf836f47cebe09a2e402e4f48d` | `06c6e5112bb666f04143c96a8fe5339a` (dataset v2) | `e900116` |
+| `30307dbf836f47cebe09a2e402e4f48d` | `06c6e5112bb666f04143c96a8fe5339a` (dataset v2) | `6c77124` |
 
 Ce Run est un Random Forest 150/8 entraîné sur la v2 du dataset : MAE = 91 952.45 MAD,
 RMSE = 110 916.4 MAD, R² = 0.9796.
@@ -324,7 +324,7 @@ dans MLflow le md5 du dataset et le commit Git comme tags du Run
 ## Historique Git
 
 ```
-e900116 Pipeline DVC : entraînement reproductible
+6c77124 Pipeline DVC : entraînement reproductible
 005d12f Version 2 : mise à jour du dataset
 fa740df Version initiale du projet avec dataset DVC
 ```
