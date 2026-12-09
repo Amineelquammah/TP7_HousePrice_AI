@@ -1,5 +1,7 @@
 # TP7 – Suivi des expériences avec MLflow et versionnement des données avec DVC
 
+- **Étudiant :** Amine Elquammah
+- **Groupe :** 5IIR G3
 - **Projet :** HousePrice AI (estimation du prix d'un logement en MAD, données synthétiques)
 - **Module :** Développement et déploiement d'applications intelligentes – EMSI, 2026-2027
 - **Outils :** Python 3.11.9 · MLflow 3.18.1 · DVC 3.67.1 · Git 2.53
